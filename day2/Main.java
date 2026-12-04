@@ -1,3 +1,5 @@
+package day2;
+
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -29,7 +31,7 @@ public class Main {
         try {
             int amount = 0;
             Waypoint current =  Waypoint.RED;
-            List<String> lines = Files.readAllLines(Path.of("/home/hamza/coding/java/codingchallenges/adventofcode/2026/input.txt"));
+            List<String> lines = Files.readAllLines(Path.of("day2/input.txt"));
             List<Waypoint> wList = new ArrayList<>();
             for(char c : lines.get(0).toCharArray()) {
                 var w = Waypoint.from(c);
